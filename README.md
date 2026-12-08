@@ -17,8 +17,8 @@ TypeScript, Electron and WebRTC.
 
 ## About this repository
 
-This repository hosts Soundilerry's releases and its auto-update feed. The source code is kept private.
+This repository hosted Soundilerry's releases and its auto-update feed. The source code is kept private.
 
 ## Status
 
-The public beta is currently paused. The latest Windows build (v1.1.8) is available under [Releases](https://github.com/erkuysal/soundilerry/releases).
+Soundilerry is no longer operational. This repository is kept as a record of the project and its past releases.
